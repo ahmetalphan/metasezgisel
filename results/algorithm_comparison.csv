@@ -1,0 +1,3 @@
+Algoritma,Pareto_Cozum_Sayisi,Hypervolume,Normalize_Hypervolume,Teorik_HV_Orani_Yuzde,IGD,Spacing,Max_Sharpe,Max_Sharpe_Getiri,Max_Sharpe_Risk,Min_Varyans_Risk,Min_Varyans_Getiri,Calisma_Suresi_sn
+NSGA-II,148,0.080263,0.731432,99.97,0.004586,0.004671,1.954456,0.556388,0.284677,0.232542,0.282523,6.4428
+MOPSO,150,0.079571,0.725134,99.11,0.007983,0.005415,1.945236,0.56225,0.28904,0.23422,0.289495,2.5627

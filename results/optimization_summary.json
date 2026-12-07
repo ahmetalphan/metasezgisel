@@ -1,0 +1,342 @@
+{
+  "dataset": {
+    "n_assets": 20,
+    "tickers": [
+      "THYAO.IS",
+      "TUPRS.IS",
+      "GARAN.IS",
+      "AKBNK.IS",
+      "YKBNK.IS",
+      "ISCTR.IS",
+      "BIMAS.IS",
+      "MGROS.IS",
+      "KCHOL.IS",
+      "SAHOL.IS",
+      "SISE.IS",
+      "EREGL.IS",
+      "ASELS.IS",
+      "TCELL.IS",
+      "TTKOM.IS",
+      "FROTO.IS",
+      "TOASO.IS",
+      "PGSUS.IS",
+      "PETKM.IS",
+      "EKGYO.IS"
+    ],
+    "short_tickers": [
+      "THYAO",
+      "TUPRS",
+      "GARAN",
+      "AKBNK",
+      "YKBNK",
+      "ISCTR",
+      "BIMAS",
+      "MGROS",
+      "KCHOL",
+      "SAHOL",
+      "SISE",
+      "EREGL",
+      "ASELS",
+      "TCELL",
+      "TTKOM",
+      "FROTO",
+      "TOASO",
+      "PGSUS",
+      "PETKM",
+      "EKGYO"
+    ],
+    "start_date": "2023-12-07",
+    "end_date": "2026-12-07",
+    "trading_days": 750,
+    "metadata": {
+      "THYAO.IS": {
+        "name": "Türk Hava Yolları",
+        "sector": "Ulaştırma"
+      },
+      "TUPRS.IS": {
+        "name": "Tüpraş",
+        "sector": "Enerji"
+      },
+      "GARAN.IS": {
+        "name": "Garanti BBVA",
+        "sector": "Bankacılık"
+      },
+      "AKBNK.IS": {
+        "name": "Akbank",
+        "sector": "Bankacılık"
+      },
+      "YKBNK.IS": {
+        "name": "Yapı Kredi",
+        "sector": "Bankacılık"
+      },
+      "ISCTR.IS": {
+        "name": "İş Bankası (C)",
+        "sector": "Bankacılık"
+      },
+      "BIMAS.IS": {
+        "name": "BİM Mağazalar",
+        "sector": "Perakende"
+      },
+      "MGROS.IS": {
+        "name": "Migros",
+        "sector": "Perakende"
+      },
+      "KCHOL.IS": {
+        "name": "Koç Holding",
+        "sector": "Holding"
+      },
+      "SAHOL.IS": {
+        "name": "Sabancı Holding",
+        "sector": "Holding"
+      },
+      "SISE.IS": {
+        "name": "Şişecam",
+        "sector": "Sanayi"
+      },
+      "EREGL.IS": {
+        "name": "Erdemir",
+        "sector": "Metal/Çelik"
+      },
+      "ASELS.IS": {
+        "name": "Aselsan",
+        "sector": "Savunma"
+      },
+      "TCELL.IS": {
+        "name": "Turkcell",
+        "sector": "Telekom"
+      },
+      "TTKOM.IS": {
+        "name": "Türk Telekom",
+        "sector": "Telekom"
+      },
+      "FROTO.IS": {
+        "name": "Ford Otosan",
+        "sector": "Otomotiv"
+      },
+      "TOASO.IS": {
+        "name": "Tofaş Oto",
+        "sector": "Otomotiv"
+      },
+      "PGSUS.IS": {
+        "name": "Pegasus",
+        "sector": "Ulaştırma"
+      },
+      "PETKM.IS": {
+        "name": "Petkim",
+        "sector": "Petrokimya"
+      },
+      "EKGYO.IS": {
+        "name": "Emlak Konut GYO",
+        "sector": "GYO"
+      }
+    },
+    "annualized_returns": {
+      "THYAO": 0.118566,
+      "TUPRS": 0.409523,
+      "GARAN": 0.395856,
+      "AKBNK": 0.276461,
+      "YKBNK": 0.255584,
+      "ISCTR": 0.180514,
+      "BIMAS": 0.360522,
+      "MGROS": 0.116005,
+      "KCHOL": 0.186187,
+      "SAHOL": 0.1534,
+      "SISE": -0.075954,
+      "EREGL": 0.217584,
+      "ASELS": 0.757081,
+      "TCELL": 0.20163,
+      "TTKOM": 0.229559,
+      "FROTO": 0.055272,
+      "TOASO": 0.177878,
+      "PGSUS": 0.063398,
+      "PETKM": -0.039918,
+      "EKGYO": 0.348147
+    },
+    "annualized_volatilities": {
+      "THYAO": 0.319704,
+      "TUPRS": 0.336717,
+      "GARAN": 0.386257,
+      "AKBNK": 0.430865,
+      "YKBNK": 0.432717,
+      "ISCTR": 0.394685,
+      "BIMAS": 0.359237,
+      "MGROS": 0.344181,
+      "KCHOL": 0.346744,
+      "SAHOL": 0.37331,
+      "SISE": 0.35072,
+      "EREGL": 0.368262,
+      "ASELS": 0.436937,
+      "TCELL": 0.342122,
+      "TTKOM": 0.391881,
+      "FROTO": 0.341993,
+      "TOASO": 0.408332,
+      "PGSUS": 0.351612,
+      "PETKM": 0.406998,
+      "EKGYO": 0.451545
+    }
+  },
+  "experiment": {
+    "pop_size": 150,
+    "n_generations": 250,
+    "n_evaluations": 37650,
+    "risk_free_rate": 0.0,
+    "seed": 42
+  },
+  "benchmark": {
+    "risk_free_rate": 0.0,
+    "reference_point_risk": 0.4471712984608513,
+    "reference_point_neg_return": -0.24650134113452343,
+    "reference_point_return": 0.24650134113452343,
+    "ideal_risk": 0.23225203198599179,
+    "ideal_return": 0.757080636275406,
+    "analytical_hv": 0.08028466941868768,
+    "analytical_normalized_hv": 0.7316343282638903
+  },
+  "algorithms": {
+    "NSGA-II": {
+      "params": {
+        "pop_size": 150,
+        "n_generations": 250,
+        "crossover_prob": 0.9,
+        "eta_c": 15.0,
+        "eta_m": 20.0,
+        "seed": 42
+      },
+      "runtime_sec": 6.4428,
+      "n_pareto_solutions": 148,
+      "hypervolume": 0.080263,
+      "normalized_hypervolume": 0.731432,
+      "hv_ratio_to_analytical": 0.999724,
+      "igd": 0.004586,
+      "spacing": 0.004671,
+      "max_sharpe": {
+        "label": "Max Sharpe",
+        "expected_return": 0.556388,
+        "risk_std": 0.284677,
+        "variance": 0.081041,
+        "sharpe_ratio": 1.954456,
+        "n_active_assets": 4,
+        "weights": {
+          "ASELS": 0.446322,
+          "TUPRS": 0.262714,
+          "GARAN": 0.171427,
+          "BIMAS": 0.118656
+        }
+      },
+      "min_variance": {
+        "label": "Min Varyans",
+        "expected_return": 0.282523,
+        "risk_std": 0.232542,
+        "variance": 0.054076,
+        "sharpe_ratio": 1.214933,
+        "n_active_assets": 9,
+        "weights": {
+          "TUPRS": 0.270651,
+          "THYAO": 0.165477,
+          "MGROS": 0.159586,
+          "TCELL": 0.084004,
+          "BIMAS": 0.076416,
+          "EREGL": 0.070366,
+          "ASELS": 0.065726,
+          "FROTO": 0.054358,
+          "GARAN": 0.05271
+        }
+      },
+      "max_return": {
+        "label": "Max Getiri",
+        "expected_return": 0.757081,
+        "risk_std": 0.436937,
+        "variance": 0.190914,
+        "sharpe_ratio": 1.7327,
+        "n_active_assets": 1,
+        "weights": {
+          "ASELS": 1.0
+        }
+      }
+    },
+    "MOPSO": {
+      "params": {
+        "pop_size": 150,
+        "n_generations": 250,
+        "archive_size": 150,
+        "w_start": 0.72,
+        "w_end": 0.35,
+        "c1": 1.5,
+        "c2": 1.5,
+        "v_max": 0.25,
+        "mutation_rate": 0.15,
+        "seed": 42
+      },
+      "runtime_sec": 2.5627,
+      "n_pareto_solutions": 150,
+      "hypervolume": 0.079571,
+      "normalized_hypervolume": 0.725134,
+      "hv_ratio_to_analytical": 0.991115,
+      "igd": 0.007983,
+      "spacing": 0.005415,
+      "max_sharpe": {
+        "label": "Max Sharpe",
+        "expected_return": 0.56225,
+        "risk_std": 0.28904,
+        "variance": 0.083544,
+        "sharpe_ratio": 1.945236,
+        "n_active_assets": 4,
+        "weights": {
+          "ASELS": 0.46874,
+          "TUPRS": 0.256622,
+          "GARAN": 0.163129,
+          "BIMAS": 0.099454,
+          "ISCTR": 0.004035,
+          "KCHOL": 0.001532,
+          "PGSUS": 0.001442,
+          "EREGL": 0.00104
+        }
+      },
+      "min_variance": {
+        "label": "Min Varyans",
+        "expected_return": 0.289495,
+        "risk_std": 0.23422,
+        "variance": 0.054859,
+        "sharpe_ratio": 1.236001,
+        "n_active_assets": 10,
+        "weights": {
+          "TUPRS": 0.315195,
+          "MGROS": 0.151058,
+          "TCELL": 0.115533,
+          "THYAO": 0.090562,
+          "BIMAS": 0.077728,
+          "GARAN": 0.065447,
+          "EREGL": 0.054858,
+          "ASELS": 0.041723,
+          "PGSUS": 0.033429,
+          "TOASO": 0.02291,
+          "FROTO": 0.00626,
+          "YKBNK": 0.005383,
+          "TTKOM": 0.005117,
+          "EKGYO": 0.003993,
+          "SISE": 0.003421,
+          "AKBNK": 0.002754,
+          "PETKM": 0.001895,
+          "ISCTR": 0.001799
+        }
+      },
+      "max_return": {
+        "label": "Max Getiri",
+        "expected_return": 0.757081,
+        "risk_std": 0.436937,
+        "variance": 0.190914,
+        "sharpe_ratio": 1.7327,
+        "n_active_assets": 1,
+        "weights": {
+          "ASELS": 1.0
+        }
+      }
+    }
+  },
+  "charts": {
+    "pareto_front": "results/charts/01_pareto_front_comparison.png",
+    "max_sharpe_weights": "results/charts/02_max_sharpe_weights.png",
+    "performance_comparison": "results/charts/03_performance_comparison.png",
+    "dataset_overview": "results/charts/04_bist30_dataset_overview.png"
+  }
+}
